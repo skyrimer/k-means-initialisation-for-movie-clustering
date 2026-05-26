@@ -1,0 +1,23 @@
+[project]
+name = "k-means-initialisation-for-movie-clustering"
+version = "0.1.0"
+description = "Comparative study of K-means initialisation algorithms for movie genre clustering"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "hydra-core>=1.3.2",
+    "kaggle>=2.1.2",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "rich>=15.0.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.5.1",
+    "tqdm>=4.67.3",
+    "umap-learn>=0.5.12",
+]
+
+[project.scripts]
+run-study = "main:main"

@@ -1,0 +1,42 @@
+defaults:
+  - _self_
+
+hydra:
+  run:
+    dir: .        # keep working directory as-is; don't create outputs/
+  output_subdir: null  # don't write .hydra/ config copies
+  job:
+    chdir: false  # never change cwd (relative paths stay valid)
+
+datasets:
+  jrobischon: jrobischon/wikipedia-movie-plots
+  srikarmell: srikarmell/cmu-movie-summary-corpus
+  suraj520: suraj520/imdb-tv-series-data
+
+paths:
+  raw_data: data/raw
+  embeddings: data/embeddings
+  results: results
+
+experiment:
+  n_seeds: 30
+  max_samples: 50000  # null = use all rows; set an integer to subsample per dataset
+
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 64
+
+kmeans:
+  max_iter: 500
+  tol: 1.0e-4
+
+initializers:
+  umap:
+    n_components: 2
+    n_neighbors: 15
+  kmeans_parallel:
+    rounds: 5
+    oversampling_factor: 2
+
+stats:
+  significance_level: 0.05

@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific: downloaded data and embedding caches
+data/raw/
+data/embeddings/

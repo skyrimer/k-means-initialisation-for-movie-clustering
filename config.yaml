@@ -20,7 +20,7 @@ paths:
 
 experiment:
   n_seeds: 30
-  max_samples: 50000  # null = use all rows; set an integer to subsample per dataset
+  max_samples: 15000  # null = use all rows; set an integer to subsample per dataset
 
 embedding:
   model: sentence-transformers/all-MiniLM-L6-v2
